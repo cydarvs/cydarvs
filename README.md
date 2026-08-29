@@ -342,6 +342,8 @@ Built with:
 
 🌐 **Portfolio:** https://cydarvs.github.io/cyfred-portfolio/
 
+💼 **LinkedIn:** https://www.linkedin.com/in/cyfred-odarve-6a68b890/
+
 💻 **GitHub:** https://github.com/cydarvs
 
 ✉️ **Email:** cyfredodarve@gmail.com
